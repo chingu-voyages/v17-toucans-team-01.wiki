@@ -5,7 +5,7 @@ Sprint 3 Goal: Basic Landing Page Web view
 - [ ] Static data no Js
 - [x] Minimal styling
 
-If achieved, we will publish the MVP to Github pages
+ If achieved, we will publish the MVP to Github pages
 
 Sprint 4 Goal: 
 - [ ] Finish mark up / content for all sections.
@@ -13,4 +13,4 @@ Sprint 4 Goal:
 - [ ] Finish FAQ Section including dropdown logic. 
 - [ ] Finish CTA Section including countdown logic.
 
-If achieved the we will publish the MVP to Github pages
+If achieved we will publish the MVP to Github pages
