@@ -10,7 +10,7 @@ Sprint 3 Goal: Basic Landing Page Web view
 Sprint 4 Goal: 
 - [ ] Finish mark up / content for all sections.
 - [ ] Place holder content for photos/vides where necessary.
-- [ ] Finish FAQ Section including dropdown logic. 
+- [x] Finish FAQ Section including dropdown logic. 
 - [ ] Finish CTA Section including countdown logic.
 
 If achieved we will publish the MVP to Github pages
