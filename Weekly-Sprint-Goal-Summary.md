@@ -13,4 +13,10 @@ Sprint 4 Goal:
 - [x] Finish FAQ Section including dropdown logic. 
 - [ ] Finish CTA Section including countdown logic.
 
+Sprint 5 Goal: 
+- [ ] Fix any remaining style issues
+- [ ] Add any remaining content
+- [ ] Finish testimonial slider 
+- [ ] Leave only responsiveness / mobile layout for sprint 6.
+
 If achieved we will publish the MVP to Github pages
